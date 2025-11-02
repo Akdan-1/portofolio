@@ -1,0 +1,122 @@
+
+
+## 🧾 **Tech Spec Document — Personal Portfolio Website**
+
+### 📌 **Project Overview**
+
+Website portofolio pribadi dengan tampilan **simple, minimalis, dan elegan** bernuansa **dark theme**.
+Bertujuan untuk menampilkan identitas pribadi, keahlian, dan kumpulan proyek secara profesional dengan pengalaman pengguna yang interaktif dan halus.
+
+---
+
+### 🧱 **Tech Stack**
+
+* **Frontend Framework:** React.js (Vite/CRA)
+* **Styling:** Tailwind CSS
+* **Animation Library:** Framer Motion / AOS (Animate on Scroll)
+* **Icon Library:** Lucide React / React Icons
+* **Deployment:** Vercel / Netlify / GitHub Pages
+
+---
+
+### 🌐 **Fitur Utama**
+
+1. **Hero Section**
+
+   * Menampilkan nama, jabatan/profesi, dan tagline singkat.
+   * Tombol CTA (Call To Action) menuju bagian “Projects” atau “Contact”.
+   * Animasi fade-in atau slide-up saat pertama kali tampil.
+
+2. **About Me (Data Diri)**
+
+   * Deskripsi singkat tentang diri kamu (nama lengkap, minat, dan latar belakang).
+   * Tampilan foto profil dengan efek hover atau animasi lembut.
+   * Tombol “Download CV”.
+
+3. **Projects Showcase**
+
+   * Daftar proyek dengan gambar thumbnail, deskripsi singkat, dan link ke demo atau GitHub.
+   * Animasi kartu muncul satu per satu saat di-scroll (AOS/Framer Motion).
+   * Filter kategori (opsional: Design, Frontend, dll).
+
+4. **Skills Section**
+
+   * Menampilkan keahlian utama seperti **UI Design**, **Frontend Development**, **Graphic Design**, dll.
+   * Menggunakan ikon dan progress bar atau animasi muncul per skill.
+
+5. **Contact Section**
+
+   * Form sederhana (Nama, Email, Pesan) dengan validasi.
+   * Terhubung ke EmailJS / Formspree untuk pengiriman pesan otomatis.
+   * Tersedia juga link media sosial (LinkedIn, GitHub, Instagram).
+
+6. **Footer**
+
+   * Berisi copyright.
+   * Link cepat ke bagian halaman.
+   * Tombol scroll-to-top dengan animasi smooth.
+
+---
+
+### 🎨 **Desain & Tema**
+
+* **Tema:** Dark minimalis dengan sentuhan warna aksen elegan (contoh: ungu tua, biru gelap, atau emerald).
+* **Font:** Sans-serif modern (contoh: Poppins, Inter, atau Outfit).
+* **Layout:** Grid dan Flexbox untuk responsif di semua perangkat.
+* **Style Guide:**
+
+  * Background: `#0F0F0F`
+  * Text Primary: `#EAEAEA`
+  * Accent: `#6366F1` (Indigo)
+  * Hover Effect: opacity transition + subtle shadow
+
+---
+
+### ⚙️ **Fitur Tambahan (Optional)**
+
+* Mode **Dark/Light toggle** (jika ingin fleksibel).
+* **Smooth Scroll Navigation** antar-section.
+* **Loading animation / preloader** sebelum halaman utama muncul.
+* **SEO Optimization** (meta tags dan struktur heading).
+
+---
+
+### 📅 **Timeline Pengembangan (Estimasi)**
+
+| Tahap                      | Deskripsi                                      | Estimasi |
+| -------------------------- | ---------------------------------------------- | -------- |
+| 1. Setup Project           | Inisialisasi React + Tailwind                  | 1 hari   |
+| 2. Layout & Styling        | Hero, About, Projects, Skills, Contact, Footer | 3–4 hari |
+| 3. Animasi & Interaksi     | Framer Motion, scroll effects                  | 2 hari   |
+| 4. Responsivitas & Testing | Mobile, tablet, desktop                        | 1–2 hari |
+| 5. Deployment              | Hosting di Vercel / Netlify                    | 1 hari   |
+
+---
+
+### 📁 **Struktur Folder (Contoh)**
+
+```
+src/
+│
+├── components/
+│   ├── Hero.jsx
+│   ├── About.jsx
+│   ├── Projects.jsx
+│   ├── Skills.jsx
+│   ├── Contact.jsx
+│   └── Footer.jsx
+│
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+├── data/
+│   ├── projectsData.js
+│   └── skillsData.js
+│
+├── App.jsx
+├── index.css
+└── main.jsx
+```
+
+ 
